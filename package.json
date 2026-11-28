@@ -1,0 +1,17 @@
+{
+  "name": "anda-todo",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "todo": "bun run src/main.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "anda": "file:../anda-ts/packages/anda"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}
