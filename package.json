@@ -1,5 +1,5 @@
 {
-  "name": "anda-todo",
+  "name": "todo-ts",
   "version": "0.1.0",
   "type": "module",
   "main": "./src/index.ts",
@@ -8,7 +8,7 @@
     "test": "bun test"
   },
   "dependencies": {
-    "anda": "file:../anda-ts/packages/anda"
+    "anda": "github:argenkiwi/anda-ts"
   },
   "devDependencies": {
     "@types/bun": "latest",

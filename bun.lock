@@ -5,7 +5,7 @@
     "": {
       "name": "anda-todo",
       "dependencies": {
-        "anda": "file:../anda-ts/packages/anda",
+        "anda": "github:argenkiwi/anda-ts",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -18,7 +18,7 @@
 
     "@types/node": ["@types/node@26.6.11", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ=="],
 
-    "anda": ["anda@file:../anda-ts/packages/anda", {}],
+    "anda": ["anda@github:argenkiwi/anda-ts#c639e00", {}, "argenkiwi-anda-ts-c639e00", "sha512-oVnto3a8UVITY5+NEnQs6RVfExi/CSk0UFzcspNEM7rHw05v5NVehIMedQVcKcHSfLZGKF30XMstncuyDgsCdA=="],
 
     "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
 
