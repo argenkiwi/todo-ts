@@ -8,11 +8,11 @@ import defer * as edit from "./nodes/edit";
 import defer * as help from "./nodes/help";
 import defer * as list from "./nodes/list";
 
-export function todoGraph<E extends Console & TodoStore>(): Graph<TodoState, E> {
-  return defineGraph<TodoState, E>()({
+export const todoGraph = <E extends Console & TodoStore>() =>
+  defineGraph<TodoState, E>()({
     entry: "dispatch",
     nodes: {
-      dispatch: node(() => new dispatch.DispatchNode<E>(), {
+      dispatch: node(() => new dispatch.DispatchNode(), {
         Add: "add",
         List: "list",
         Edit: "edit",
@@ -20,29 +20,29 @@ export function todoGraph<E extends Console & TodoStore>(): Graph<TodoState, E> 
         Help: "help",
         Invalid: "help",
       }),
-      add: node(() => new add.AddNode<E>(), {
+      add: node(() => new add.AddNode(), {
         Added: END,
         InvalidInput: END,
         StoreError: END,
       }),
-      list: node(() => new list.ListNode<E>(), {
+      list: node(() => new list.ListNode(), {
         Listed: END,
         Empty: END,
         StoreError: END,
       }),
-      edit: node(() => new edit.EditNode<E>(), {
+      edit: node(() => new edit.EditNode(), {
         Updated: END,
         NotFound: END,
         InvalidInput: END,
         StoreError: END,
       }),
-      delete: node(() => new del.DeleteNode<E>(), {
+      delete: node(() => new del.DeleteNode(), {
         Deleted: END,
         NotFound: END,
         InvalidInput: END,
         StoreError: END,
       }),
-      help: node(() => new help.HelpNode<E>(), { Done: END }),
+      help: node(() => new help.HelpNode(), { Done: END }),
     },
   });
-}
+
