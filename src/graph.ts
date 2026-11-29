@@ -1,4 +1,4 @@
-import { defineGraph, END, node, type Graph } from "anda";
+import { defineGraph, END, type Graph, node } from "anda";
 import type { Console, TodoStore } from "./ports";
 import type { TodoState } from "./state";
 import defer * as add from "./nodes/add";
@@ -12,7 +12,7 @@ export const todoGraph = <E extends Console & TodoStore>() =>
   defineGraph<TodoState, E>()({
     entry: "dispatch",
     nodes: {
-      dispatch: node(() => new dispatch.DispatchNode(), {
+      dispatch: node(() => dispatch.dispatchNode(), {
         Add: "add",
         List: "list",
         Edit: "edit",
@@ -20,29 +20,28 @@ export const todoGraph = <E extends Console & TodoStore>() =>
         Help: "help",
         Invalid: "help",
       }),
-      add: node(() => new add.AddNode(), {
+      add: node(() => add.addNode(), {
         Added: END,
         InvalidInput: END,
         StoreError: END,
       }),
-      list: node(() => new list.ListNode(), {
+      list: node(() => list.listNode(), {
         Listed: END,
         Empty: END,
         StoreError: END,
       }),
-      edit: node(() => new edit.EditNode(), {
+      edit: node(() => edit.editNode(), {
         Updated: END,
         NotFound: END,
         InvalidInput: END,
         StoreError: END,
       }),
-      delete: node(() => new del.DeleteNode(), {
+      delete: node(() => del.deleteNode(), {
         Deleted: END,
         NotFound: END,
         InvalidInput: END,
         StoreError: END,
       }),
-      help: node(() => new help.HelpNode(), { Done: END }),
+      help: node(() => help.helpNode(), { Done: END }),
     },
   });
-
