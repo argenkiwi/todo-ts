@@ -18,7 +18,7 @@
 
     "@types/node": ["@types/node@26.6.11", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ=="],
 
-    "anda": ["anda@github:argenkiwi/anda-ts#ef19044", {}, "argenkiwi-anda-ts-ef19044", "sha512-CPEULzSQ6cXmifAsLtOx17uIJ4fUluSSXmM4nwdEv7DRw3oHboPiPpRDjBdO7Ag52mlrUI1gPvfmtMf+QEaxfA=="],
+    "anda": ["anda@github:argenkiwi/anda-ts#29c61cd", {}, "argenkiwi-anda-ts-29c61cd", "sha512-3r4A8UrXlUFcAz+TsehMkDIybg7Zg/6k3KFPHOYkSelzOo8BDKAd+orJ55Ik4xkYecHjCNrXO3vjudNFjgWrJQ=="],
 
     "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
 
