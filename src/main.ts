@@ -1,3 +1,4 @@
+#!/usr/bin/env bun
 import { SystemEnv } from "./env/system";
 import { todoGraph } from "./graph";
 import { TodoState } from "./state";
