@@ -17,10 +17,10 @@ export const helpNode = (): HelpNode => (state, env) => {
   env.writeLine("  help                           Show this help message");
   env.writeLine("");
   env.writeLine("Examples:");
-  env.writeLine('  bun run todo add "Buy groceries"');
-  env.writeLine("  bun run todo list");
-  env.writeLine('  bun run todo edit 1 "Buy oat milk" --done');
-  env.writeLine("  bun run todo delete 1");
+  env.writeLine('  todo add "Buy groceries"');
+  env.writeLine("  todo list");
+  env.writeLine('  todo edit 1 "Buy oat milk" --done');
+  env.writeLine("  todo delete 1");
 
   return [state, "Done"];
 };
