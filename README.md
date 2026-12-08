@@ -95,10 +95,10 @@ src/
 ├── env/          # System (stdin/stdout + JSON file) and scripted environments
 ├── state.ts      # Shared state
 └── types.ts      # Todo and outcome types
-specs/todo.md     # Behavioural specification of each node
+specs.md          # Behavioural specification of each node
 ```
 
-See [`specs/todo.md`](specs/todo.md) for the full specification.
+See [`specs.md`](specs.md) for the full specification.
 
 ## Development
 
